@@ -1,13 +1,99 @@
 /* CSS by Rachel Russo */
 /* Color Palette 
-burgandy= #4D1322
-berry pink=#8E244A
-butter yellow=#FBD684
-salmon=#CF4E4E
-light pink=#FCB7B5
+cream = #f8f3de
+off-white = #edece6
+burnt orange = #d95b39
+charcoal = #252525
+warm gray = #b9b8b3
+dark burnt orange = #a83e24
 */ 
 
 /* GLOBAL (base) MOBILE FIRST */
 body {
-    background-color:#FCB7B5
+    background-color: #f8f3de;
+    color: #252525;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+
 }
+header {
+    background-color: #f8f3de;
+    text-align: center;
+    padding: 40px 20px;
+
+}
+h1 {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 48px;
+    color: #a83e24;
+    margin: 0;
+}
+/* Navigation */
+nav {
+    background-color: #edece6;
+    padding: 15px;
+}
+nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    gap: 15px;
+}
+nav a {
+    color: #252525;
+    text-decoration: none;
+}
+nav a:hover {
+    color: #a83e24;
+    text-decoration: underline;
+}
+/* Main Layout */
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+section {
+    background-color: #edece6;
+    padding: 30px;
+    align-self: start;
+}
+h2 {
+    font-family: Georgia, sefif;
+    color: #a83e24;
+}
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+/* Footer */
+footer {
+    background-color: #252525;
+    color: #f8f3de;
+    text-align: center;
+    padding: 20px;
+}
+/* Larger Screens */
+@media screen and (min-width: 768px) {
+    nav ul {
+        flex-direction: row;
+        justify-content: center;
+        gap: 30px;
+    }
+    main {
+        grid-template-columns: 1fr 1fr;
+        padding: 40px;
+    }
+    h1 {
+        font-size: 72px;
+    }
+}
+
